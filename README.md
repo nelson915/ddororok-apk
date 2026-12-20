@@ -2,9 +2,9 @@
 
 갤럭시에서 원하는 시각이나 일정 시간이 지난 뒤 일반 전화 종료를 요청하는 앱입니다. Android 12 이상에서 설치할 수 있습니다.
 
-## [⬇️ 또로록 APK 다운로드](https://github.com/nelson915/ddororok-apk/releases/latest/download/Ddororok.apk)
+## [⬇️ 또로록 APK 다운로드](https://raw.githubusercontent.com/nelson915/ddororok-apk/main/Ddororok.apk)
 
-[버전별 다운로드 및 변경 사항](https://github.com/nelson915/ddororok-apk/releases)
+v1.0 테스트 버전 · 갤럭시 S22+와 S25 FE 실기기에서 통화 종료는 아직 검증되지 않았습니다.
 
 ## 설치와 사용
 
